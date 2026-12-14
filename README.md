@@ -13,14 +13,15 @@ I build practical software at the intersection of **fintech, web platforms, mobi
 
 ## Selected work
 
-| Project | Focus |
-| --- | --- |
-| [GoTrade](https://github.com/Patric-svg/go-trade-) | Go-based trading and market-data toolkit |
-| [Orderflow 2](https://orderflow-2.vercel.app) | Interactive market-structure and trading interface |
-| [Forex Roadmap](https://fxroadmap.vercel.app) | Structured learning resource for forex analysis |
-| [Proxy Checker](https://github.com/Patric-svg/proxy-checker) | Python networking utility for proxy validation |
-| [Hostel Vibe App](https://github.com/Patric-svg/hostel-vibe-app) | Full-stack accommodation and student-living application |
-| [Trading System](https://github.com/Patric-svg/trading-system) | Multi-language quantitative trading architecture |
+| Project | What it is | Stack | Demo |
+| --- | --- | --- | --- |
+| [GoTrade Sentinel](https://github.com/Patric-svg/go-trade-) | Real-time crypto price dashboard with a resilient API layer | Go, JavaScript | |
+| [Hostel Vibe](https://github.com/Patric-svg/hostel-vibe-app) | Hostel booking app with a live bed map and checkout | Next.js, TypeScript, Tailwind CSS, Supabase | |
+| [Algorithmic Trading System](https://github.com/Patric-svg/ATS) | Trading research workspace with backend, frontend, signal research and backtesting | Python, JavaScript, Docker | |
+| [Algorithmic Trading Academy](https://github.com/Patric-svg/orderflow-2) | Nine-phase roadmap for learning algorithmic trading, with progress tracking | HTML, CSS, JavaScript | [Live](https://orderflow-2.vercel.app) |
+| [Forex Trading Roadmap](https://github.com/Patric-svg/fxroadmap) | Six-stage forex learning path with curated resources | HTML, CSS, JavaScript | [Live](https://fxroadmap.vercel.app) |
+| [Proxy Checker](https://github.com/Patric-svg/proxy-checker) | Concurrent proxy availability checker for authorised testing | Python | |
+| [Kali Linux on WSL2](https://github.com/Patric-svg/kali-wsl2-setup-guide) | Practical guide to running Kali Linux on Windows with WSL2 | Linux, WSL2 | |
 
 ## Engineering principles
 
