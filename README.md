@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Patrick%20Mburu&fontSize=50&fontColor=ffffff&fontAlignY=36&desc=Full-stack%20%E2%80%A2%20Android%20%E2%80%A2%20Fintech%20%E2%80%A2%20Quant%20Systems&descAlignY=58&descSize=18" alt="Patrick Mburu banner" width="100%" />
+  <img src="assets/fintech-banner.png" alt="Patrick Mburu — Quantitative Developer · Fintech Engineer · Full-Stack" width="100%" />
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/patrick-mburu"><img src="https://img.shields.io/badge/LinkedIn-patrick--mburu-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/patrick-mburujr"><img src="https://img.shields.io/badge/LinkedIn-patrick--mburujr-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:patrick549mburu@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Location-Nairobi%2C%20Kenya-2E7D32?style=flat-square&logo=googlemaps&logoColor=white" alt="Nairobi, Kenya" />
   <img src="https://komarev.com/ghpvc/?username=Patric-svg&style=flat-square&color=0e75b6&label=Profile+views" alt="Profile views" />
@@ -27,6 +27,24 @@ I build practical software at the intersection of **fintech, web platforms, mobi
 - 📱 Developing **Android apps** with maintainable architecture
 - 🛡️ Studying **defensive security** and responsible vulnerability research
 - 🤝 Open to collaborating on software, fintech, analytics and defensive-security projects
+
+## 📈 Fintech focus
+
+| | Area | What I do |
+|---|---|---|
+| 🧪 | **Alpha research** | Design, backtest and simulate quantitative signals on WorldQuant BRAIN (Gold tier), judged on Sharpe ratio and consistency |
+| 🤖 | **Trading systems** | Multi-language trading architecture with Python analytics, Node.js services and MQL5 expert advisors |
+| 📡 | **Market data** | Real-time price APIs with resilient error handling (GoTrade Sentinel, CoinGecko) |
+| 🛡️ | **Risk & research hygiene** | Out-of-sample validation, no look-ahead or survivorship bias, paper trading before live |
+| 🎓 | **Fintech education** | Algorithmic Trading Academy and Forex Trading Roadmap for new traders |
+
+## 🏅 Certifications
+
+<p>
+  <img src="https://img.shields.io/badge/WorldQuant%20BRAIN-Gold%20%C2%B7%202026-D4AF37?style=for-the-badge&logo=databricks&logoColor=white" alt="WorldQuant BRAIN Gold" />
+  <img src="https://img.shields.io/badge/Ajira%20Digital-Financial%20Markets%20%26%20Trading%20%C2%B7%202025-0E7C3A?style=for-the-badge&logo=bookstack&logoColor=white" alt="Ajira Digital Financial Markets and Trading" />
+  <img src="https://img.shields.io/badge/Moringa%20School-Artificial%20Intelligence%20%C2%B7%202025-F15A24?style=for-the-badge&logo=openai&logoColor=white" alt="Moringa School AI" />
+</p>
 
 ## 🧰 Tech stack
 
@@ -67,7 +85,7 @@ I build practical software at the intersection of **fintech, web platforms, mobi
 ## 📫 Connect
 
 <p>
-  <a href="https://www.linkedin.com/in/patrick-mburu"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/patrick-mburujr"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Patric-svg?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
